@@ -62,6 +62,12 @@ An example of the necessary library definitions on a unix system (but not mac). 
     }
 In this section, you can select which implementations of different hardware devices you require. Simply use the appropriate number to indicate which implementation should be used. As new devices are implemented, the config.pri.template file will be updated to reflect the changes.
 
+* **Anytime the config.pri file is edited, the entire program must be rebuilt for changes to take effect.** If you use the Qt Creator IDE, this can be accomplished by selecting "Rebuild project." Otherwise, a "make clean" followed by "make" should suffice.
+
 ## Program Data Storage
 
 * BlackChirp stores all of its data (with the exception of user-specific display settings) under a single directory. By default, BlackChirp is configured to use the directory /home/data on UNIX systems and C:\data on Windows systems. The default behavior can be overridden by setting a system environment variable named BC_DATADIR. On UNIX, the best way to do this is by adding an entry to /etc/profile (or /etc/profile.local to prevent system updates from overwriting your changes). On Windows, the environment variable can be set from the GUI or by using the SETX command on the command prompt. **This directory must exist and be writable by any users who will use BlackChirp before running the program.** Note that if you change the BC_DATADIR environment variable, the program will generate a new config file, so all stored settings (e.g. communication information, last used settings, etc) will be lost. These can be recovered by copying over some or all of the BlackChirp.conf file located in OLD_BC_DATADIR/CrabtreeLab.
+
+# Configuring BlackChirp on First Run
+
+After successfully compiling BlackChirp and launching the program, you will need to configure your instrument settings. First, select the Hardware>Rf Configuration menu:
