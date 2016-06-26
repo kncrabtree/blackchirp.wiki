@@ -71,7 +71,9 @@ In this section, you can select which implementations of different hardware devi
 # Configuring BlackChirp on First Run
 
 After successfully compiling BlackChirp and launching the program, you will need to configure your instrument settings. First, select the Hardware>Rf Configuration menu:
+
 ![RF Configuration Dialog](images/rfconfig.png)
+
 The dialog is divided into two parts: the TX side which configures the chirp upconversion chain, and the RCVR side which handles the FID downconversion. BlackChirp is designed to allow arbitrary stages of multiplication to the AWG output and the output of a (possibly tunable) local oscillator. The two multiplied signals are then considered to be mixed, and the selected sideband may be further multiplied by an arbitrary factor. On the RCVR side, the FID is mixed with a second oscillator (possibly also controllable and multiplied), and the appropriate sideband is considered to be sent to the oscilloscope.
 * AWG multiplication: The factor by which the raw frequency output of the Arbitrary Waveform Generator is multiplied prior to mixing with the TX oscillator.
 * TX LO multiplication: The factor by which the raw frequency output of the TX oscillator is multiplied prior to mixing with the Arbitrary Waveform Generator.
