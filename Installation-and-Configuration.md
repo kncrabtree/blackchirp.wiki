@@ -71,3 +71,4 @@ In this section, you can select which implementations of different hardware devi
 # Configuring BlackChirp on First Run
 
 After successfully compiling BlackChirp and launching the program, you will need to configure your instrument settings. First, select the Hardware>Rf Configuration menu:
+![RF Configuration Dialog](images/rfconfig.png)
