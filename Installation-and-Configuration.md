@@ -1,8 +1,12 @@
 # Contents
 
 * [Prerequisites](https://github.com/kncrabtree/blackchirp/wiki/Installation-and-Configuration#prerequisites)
-* [Initial Configuration](https://github.com/kncrabtree/blackchirp/wiki/Installation-and-Configuration#initial_configuration)
-** [Customizing config.pri](https://github.com/kncrabtree/blackchirp/wiki/Installation-and-Configuration#customizable_sections_of_config_pri)
+* [Initial Configuration](https://github.com/kncrabtree/blackchirp/wiki/Installation-and-Configuration#initial-configuration)
+    * [Customizing config.pri](https://github.com/kncrabtree/blackchirp/wiki/Installation-and-Configuration#customizable-sections-of-configpri)
+    * [Program Data Storage](https://github.com/kncrabtree/blackchirp/wiki/Installation-and-Configuration#program-data-storage)
+* [First Run](https://github.com/kncrabtree/blackchirp/wiki/Installation-and-Configuration#configuring-blackchirp-on-first-run)
+    * [RF Configuration](https://github.com/kncrabtree/blackchirp/wiki/Installation-and-Configuration#rf-configuration)
+    * [Communication Settings](https://github.com/kncrabtree/blackchirp/wiki/Installation-and-Configuration#communication-settings)
 
 # Prerequisites
 
