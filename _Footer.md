@@ -1,0 +1,1 @@
+![BalckChirp logo](images/bc_logo_small.png)
