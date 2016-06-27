@@ -1,12 +1,15 @@
 # Contents
 
-* [Menu Items](https://github.com/kncrabtree/blackchirp/wiki/user_guide/User-Interface#menu-items)
-* [Left Sidebar](https://github.com/kncrabtree/blackchirp/wiki/user_guide/User-Interface#left-sidebar)
-* [Control](https://github.com/kncrabtree/blackchirp/wiki/user_guide/User-Interface#control)
-* [CP-FTMW](https://github.com/kncrabtree/blackchirp/wiki/user_guide/User-Interface#cp-ftmw)
-* [LIF](https://github.com/kncrabtree/blackchirp/wiki/user_guide/User-Interface#lif)
-* [Tracking](https://github.com/kncrabtree/blackchirp/wiki/user_guide/User-Interface#tracking)
-* [Log](https://github.com/kncrabtree/blackchirp/wiki/user_guide/User-Interface#log)
+* [Menu Items](#menu-items)
+    * [Acquisition Menu](#acquisition-menu)
+    * [Hardware Menu](#hardware-menu)
+    * [View Menu](#view-menu)
+* [Left Sidebar](#left-sidebar)
+* [Control](#control)
+* [CP-FTMW](#cp-ftmw)
+* [LIF](#lif)
+* [Tracking](#tracking)
+* [Log](#log)
 
 # Menu Items
 
