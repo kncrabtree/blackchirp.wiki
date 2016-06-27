@@ -1,1 +1,1 @@
-![BlackChirp logo](wiki/images/bc_logo_small.png)
+Kyle N. Crabtree, kncrabtree@ucdavis.edu
