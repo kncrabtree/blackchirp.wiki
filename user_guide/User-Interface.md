@@ -59,6 +59,8 @@ From this dialog, you can also resolve snapshots and perform an ASCII export.
 
 # Left Sidebar
 
+[![Left Sidebar](images/bc-left-sidebar.png)](images/bc-left-sidebar.png)
+
 * **Expt**: Shows the number of either the _ongoing_ or  _last completed_ experiment, depending on whether an acquisition is active.
 * **TX**: The current oscillator frequency for the upconversion chain (controlled in the [Rf Configuration menu](Installation-and-Configuration#rf-configuration)).
 * **RCVR**: The current oscillator frequency for the downconversion chain (also controlled in the [Rf Configuration menu](Installation-and-Configuration#rf-configuration)).
@@ -66,6 +68,9 @@ From this dialog, you can also resolve snapshots and perform an ASCII export.
 If a virtual control unit is used, this displays the values entered on the [control tab](#control).
 The LED next to the pressure indicates whether pressure PID control is enabled, and the LED next to each channel indicates whether gas flow is enabled on that channel.
 * **Pulse Configuration box**: Indicates which pulse generator channels are currently active.
+* **FTMW Progress**: During an ongoing acquisition that involves CP-FTMW spectroscopy, this bar shows an indication of the CP-FTMW experiment progress.
+During a "Forever" experiment, this will show a busy progress bar, and during a "Peak Up" session, this will show progress toward filling the number of shots requested in the rolling average.
+* **LIF Progress**: During an ongoing acquisition that involves LIF, this bar shows an indication of the LIF experiment progress.
 
 # Control
 
