@@ -95,6 +95,8 @@ The dialog is divided into two parts: the TX side which configures the chirp upc
 
 All devices that communicate over standardized protocols (TCP socket, RS232, or GPIB) can be configured in the Hardware>Communication menu:
 
+![Communication Dialog](images/communication.png)
+
 Select the device you wish to configure from the appropriate dropdown menu, enter its settings, and press the "Test Connection" button. Any problems that occur during the communication test will be reported.
 
 Other devices that communicate over different protocols can be tested using Hardware>Test all connections, which will perform a communication test on all connected pieces of equipment. In the future, more custom dialogs can be added for further configuration (similar to that for the IO board). However, developers may always add appropriate key/value pairs to the BlackChirp settings; these can be accessed using the QSettings object with the appropriate scope. On Linux, settings are stored in a text file located at BC_DATADIR/CrabtreeLab/BlackChirp.conf; on Mac OSX, they are stored using the CFPreferences API, and on Windows, settings are stored in the system registry. See the QSettings documentation for more details.
