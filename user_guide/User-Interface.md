@@ -59,7 +59,7 @@ From this dialog, you can also resolve snapshots and perform an ASCII export.
 
 # Left Sidebar
 
-[![Left Sidebar](images/bc-left-sidebar.png)](images/bc-left-sidebar.png)
+[![Left Sidebar](images/bc-left-panel.png)](images/bc-left-panel.png)
 
 * **Expt**: Shows the number of either the _ongoing_ or  _last completed_ experiment, depending on whether an acquisition is active.
 * **TX**: The current oscillator frequency for the upconversion chain (controlled in the [Rf Configuration menu](Installation-and-Configuration#rf-configuration)).
