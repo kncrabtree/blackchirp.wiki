@@ -16,6 +16,8 @@ Upon starting BlackChirp, the user interface will launch and will look something
 
 In the upper left part of the user interface (UI), there are three menu items, as well as a toolbar with commonly-used actions.
 
+[![BlackChirp menu](images/bc-menu-toolbar.png)](bc-menu-toolbar.png)
+
 ## Acquisition menu
 
 * **Start Experiment**: Launches a wizard that allows the user to configure and initiate an acquisition session.
