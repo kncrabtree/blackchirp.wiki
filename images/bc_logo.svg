@@ -16,9 +16,9 @@
    version="1.1"
    inkscape:version="0.91 r13725"
    sodipodi:docname="bc_logo.svg"
-   inkscape:export-filename="/home/kncrabtree/Documents/programs/blackchirp/src/icons/bc_logo_small.png"
-   inkscape:export-xdpi="5.8057141"
-   inkscape:export-ydpi="5.8057141">
+   inkscape:export-filename="/home/kncrabtree/Documents/programs/blackchirp/wiki/images/bc_logo_large.png"
+   inkscape:export-xdpi="123.85524"
+   inkscape:export-ydpi="123.85524">
   <defs
      id="defs4" />
   <sodipodi:namedview
@@ -80,7 +80,10 @@
        y="877.76361"
        id="text4140"
        sodipodi:linespacing="125%"
-       transform="scale(0.96117765,1.0403904)"><tspan
+       transform="scale(0.96117765,1.0403904)"
+       inkscape:export-filename="/home/kncrabtree/Documents/programs/blackchirp/src/icons/text4140.png"
+       inkscape:export-xdpi="5.8057141"
+       inkscape:export-ydpi="5.8057141"><tspan
          sodipodi:role="line"
          id="tspan4142"
          x="-16.230888"
