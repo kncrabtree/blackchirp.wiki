@@ -12,7 +12,7 @@
 
 Upon starting BlackChirp, the user interface will launch and will look something like the screenshot below:
 
-![BlackChirp UI](images/bc-control.png)
+[![BlackChirp UI](images/bc-control.png)](images/bc-control.png)
 
 # Left Sidebar
 
