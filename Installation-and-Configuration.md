@@ -1,3 +1,9 @@
+# Contents
+
+* [Prerequisites](https://github.com/kncrabtree/blackchirp/wiki/Installation-and-Configuration#prerequisites)
+* [Initial Configuration](https://github.com/kncrabtree/blackchirp/wiki/Installation-and-Configuration#initial_configuration)
+** [Customizing config.pri](https://github.com/kncrabtree/blackchirp/wiki/Installation-and-Configuration#customizable_sections_of_config_pri)
+
 # Prerequisites
 
 * C++11 compliant compiler (e.g., gcc 4.8+)
