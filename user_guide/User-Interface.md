@@ -37,7 +37,35 @@ For example, 3, 6-10, 12, 14 would export experiments 3, 6, 7, 8, 9, 10, 12, and
 
 ## Hardware menu
 
+* **Sleep**: Puts the program into or out of standby mode.
+Each HardwareObject may implement a sleep() function that will disable a certain aspect of its functionality until it is awakened.
+For instance, a FlowController object may turn off all of its flow channels to prevent gas from flowing, and a PulseGenerator may stop generating pulses.
+* **Communication**: Configure and test communication for TCP, RS232, and GPIB instrments.
+If a communication problem occurs, it is often sufficient to simply open this menu and test the connection to the offending device to reset it and re-enable the program.
+* **Test all connections**: Tests communication to all devices associated with the program.
+* **IO Board**: A dialog that allows configuration settings to be made if an analog/digital I/O board is used with the program for recording auxiliary data.
+* **Rf Configuration**: Configure settings related to the microwave upconversion and downconversion chains.
+For more information, see the section on [Rf Configuration](Installation-and-Configuration#rf-configuration) in the Installation and Configuration page.
+
+## View menu
+
+Most of the items in the View menu simply refocus the program on the corresponding tab.
+However, there are some exceptions:
+
+* **Tracking>Autoscale All**: Resets all plots on the tracking tab to their default axis ranges.
+* **Num Graphs**: Change the nunmber of graphs displayed on the tracking tab.
+* **View Experiment**: Launches a window that shows data from a past experiment.
+From this dialog, you can also resolve snapshots and perform an ASCII export.
+
 # Left Sidebar
+
+* **Expt**: Shows the number of either the _ongoing_ or  _last completed_ experiment, depending on whether an acquisition is active.
+* **TX**: The current oscillator frequency for the upconversion chain (controlled in the [Rf Configuration menu](Installation-and-Configuration#rf-configuration)).
+* **RCVR**: The current oscillator frequency for the downconversion chain (also controlled in the [Rf Configuration menu](Installation-and-Configuration#rf-configuration)).
+* **Flow Status box**: Shows the most recently measured manifold pressure and gas flow rates, if connected to an actual flow control unit.
+If a virtual control unit is used, this displays the values entered on the [control tab](#control).
+The LED next to the pressure indicates whether pressure PID control is enabled, and the LED next to each channel indicates whether gas flow is enabled on that channel.
+* **Pulse Configuration box**: Indicates which pulse generator channels are currently active.
 
 # Control
 
