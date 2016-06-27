@@ -1,1 +1,1 @@
-![BlackChirp logo](images/bc_logo_small.png)
+![BlackChirp logo](wiki/images/bc_logo_small.png)
