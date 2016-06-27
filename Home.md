@@ -1,4 +1,6 @@
-![BlackChirp logo](wiki/images/bc_logo_med.png) Welcome to the BlackChirp wiki!
+![BlackChirp logo](wiki/images/bc_logo_med.png)
+
+**Welcome to the BlackChirp wiki!**
 
 BlackChirp is an open-source data acquisition program for chirped-pulse Fourier transform microwave spectrometers written by Kyle N. Crabtree. While the program to date has only been used on Linux systems, it is potentially able to run on Windows and Mac OSX. BlackChirp is made available under version 3 of the GNU Public License. The text of this license and is included with the source code under the COPYING file and must be included in any distribution of the source code. The text of other licenses for subcomponents are included under COPYING.qwt and COPYING.lesser.
 
