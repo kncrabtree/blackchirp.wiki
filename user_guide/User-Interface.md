@@ -6,6 +6,8 @@
     * [View Menu](#view-menu)
 * [Left Sidebar](#left-sidebar)
 * [Control](#control)
+    * [Gas Control](#gas-control)
+    * [Pulse Configuration](pulse-configuration)
 * [CP-FTMW](#cp-ftmw)
 * [LIF](#lif)
 * [Tracking](#tracking)
@@ -13,7 +15,7 @@
 
 # Menu Items
 
-Upon starting BlackChirp, the user interface will launch and will look something like the screenshot below (note that some portions of the UI may not be visible depending on the [program configuration](Installation-and-Configuration):
+Upon starting BlackChirp, the user interface will launch and will look something like the screenshot below (note that some portions of the UI may not be visible depending on the [program configuration](Installation-and-Configuration), and your color scheme may be different):
 
 [![BlackChirp UI](images/bc-control.png)](images/bc-control.png)
 
@@ -78,6 +80,20 @@ During a "Forever" experiment, this will show a busy progress bar, and during a 
 * **LIF Progress**: During an ongoing acquisition that involves LIF, this bar shows an indication of the LIF experiment progress.
 
 # Control
+
+The control tab allows for real-time control of various parts of the instrument between experiments. Depending on the [program configuration](Installation-and-Configuration), not all parts of the UI will be available, and interaction with the controls is only possible when all hardware has connected successfully and no acquisition is ongoing.
+
+[![Control Tab](images/bc-control-tab.png)](images/bc-control-tab.png)
+
+## Gas Control
+
+The gas control box handles interactions with the gas flow controller, if enabled. If no flow controller is enabled, then this box can be used to record information about the sample composition. Each gas can be assigned a name which will be used elsewhere in the program and in the data files, and the first 8 characters of the name will appear in the gas flow display on the left panel. Entering a setpoint will communicate the new value to the gas flow control unit; if a device is actually connected, the value in the box will be overwritten by the value returned by the control unit once the new setting has been made.
+
+If using a gas flow controller equipped with a pressure gauge for PID control, the pressure setpoint can be entered, and PID control initiated by pressing the "Pressure Control Mode" button. If your system operates in constant flow mode rather than constant pressure mode, it is recommended to use the pressure control mode button as a master on/off switch for all channels instead.
+
+Presently, the units and number of decimal places on these boxes are hardcoded. In the event that more flexibility is needed, upvote [issue 4](https://github.com/kncrabtree/blackchirp/issues/4).
+
+## Pulse Configuration
 
 # CP-FTMW
 
