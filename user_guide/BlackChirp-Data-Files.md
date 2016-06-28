@@ -28,6 +28,8 @@ where `x = floor(z/1000000)` and `y = floor(z/1000)`. In other words, x is the m
 
 Each experiment folder contains several different types of files, each of which records different information about an aspect of the experiment. While this may be slightly inconvenient from the point of view of the end user, breaking the experiment up in this manner allows for more economical data storage and more robust backward compatibility as features of the program involve. For convenience, a set of [python scripts](Python-Analysis-Scripts) have been developed that are capable of reading in all of the data into an easy-to-use python object.
 
+Brief descriptions of the data contained in each file type are given below.
+
 [top](#contents)
 
 ## Chirp file (.chp)
