@@ -32,6 +32,27 @@ Each experiment folder contains several different types of files, each of which 
 
 ## Chirp file (.chp)
 
+The chirp file contains information about the upconversion chain and microwave chirp used with a CP-FTMW measurement. Note that if an experiment did not involve CP-FTMW spectroscopy, this file will not be present. An example of the contents of a chirp file is shown below:
+
+    ChirpConfigAwgMult      1.0     
+    ChirpConfigChirpInterval        20.000  μs
+    ChirpConfigMixerSideband        -1.0    
+    ChirpConfigNumChirps    1       
+    ChirpConfigPostChirpProtection  0.300   μs
+    ChirpConfigPreChirpDelay        0.100   μs
+    ChirpConfigPreChirpProtection   0.010   μs
+    ChirpConfigTotalMult    4.0     
+    ChirpConfigTxFreq  5760.000        MHz
+    ChirpConfigTxMult  2.0     
+    
+    Segment 4895.000        1520.000        0.5000
+    
+    #Segment        26500.000       40000.000       0.5000
+
+The file contains several key-value-unit sets delimited by tab characters; these refer to upconversion chain settings needed to convert desired chirp frequencies to raw AWG frequencies and vice-versa, as well as settings pertaining to the chirp's protection/enable pulses, number of chirps, and chirp interval. Following an empty line, a line starting with "Segment" contains the AWG starting frequency and ending frequency (both in MHz) and the duration of the segment in microseconds. If multiple segments were defined, then multiple such lines will appear. After another blank line, a corresponding "#Segment" line appears with the converted chirp frequencies (in MHz) and duration in microseconds.
+
+This file can be loaded in the chirp configuration stage of the Experiment Creation wizard to ensure that a future acquisition uses the same parameters as a previous experiment. However, if the Rf configuration has been changed, then the chirp file will not be able to be loaded successfully, and the program will report an error.
+
 [top](#contents)
 
 ## FID file (.fid)
