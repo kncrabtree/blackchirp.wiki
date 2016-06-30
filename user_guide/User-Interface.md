@@ -95,6 +95,16 @@ Presently, the units and number of decimal places on these boxes are hardcoded. 
 
 ## Pulse Configuration
 
+At the bottom of the control tab, the program shows the current configuration of the pulse generator, along with a plot summarizing the current configuration. At present, the pulse generator configuration assumes that all pulse timings are relative to a single clock pulse, and that the pulse rate can be controlled by the user. More complicated configurations may be possible, but are not integrated with the software.
+
+[![Pulse configuration](images/pulses.png)](images/pulses.png)
+
+On the left side of the widget, the delay and pulse width for each channel can be controlled, as well as whether each channel is enabled. Additionally, the repetition rate for the pulser as a whole can be controlled. For each channel, there is a configuration button (indicated by a wrench icon) that allows for additional control:
+
+[![Pulse configuration options](images/pulses-options.png)](images/pulses-options.png)
+
+The pulse channel name will be displayed on the UI. It is best to keep the name 4 characters or fewer. The "Active High/Active Low" button toggles the polarity of the pulse, and the step size boxes control how large of a step is taken when the user clicks one of the arrows or moves the mouse wheel in the corresponding control box for that channel.
+
 # CP-FTMW
 
 # LIF
