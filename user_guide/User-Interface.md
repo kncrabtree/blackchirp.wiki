@@ -117,6 +117,7 @@ Control options:
 * **Sample Rate**: Sets the horizontal sampling rate of the scope.
 * **Record Length**: Sets the number of samples recorded per trigger event.
 * **Ref Enabled**: If enabled, a second channel will be recorded. The integrated LIF signal will be divided by the integrated signal from this channel. This is intended for normalizing the LIF signal by the relative pulse intensity of the excitation laser.
+* **Ref V Scale**: As LIF V scale, but for the reference channel.
 
 More control options are accessible by right-clicking the LIF plot, which can be zoomed by using the mouse wheel and panned by middle-clicking and dragging:
 
