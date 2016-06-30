@@ -130,6 +130,8 @@ More control options are accessible by right-clicking the LIF plot, which can be
 * **Reset Averages**: Clear all averaged traces and restart averaging.
 * **Average X shots**: Change number of shots included in the rolling average.
 
+The LIF and/or ref channel visibilities can be toggled by clicking the corresponding legend item below the plot, and the color of each change can be change by right-clicking its legend entry.
+
 # CP-FTMW
 
 # LIF
