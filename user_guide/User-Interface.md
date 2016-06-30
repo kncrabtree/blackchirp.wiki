@@ -7,7 +7,8 @@
 * [Left Sidebar](#left-sidebar)
 * [Control](#control)
     * [Gas Control](#gas-control)
-    * [Pulse Configuration](pulse-configuration)
+    * [Pulse Configuration](#pulse-configuration)
+    * [LIF Control](#lif-control)
 * [CP-FTMW](#cp-ftmw)
 * [LIF](#lif)
 * [Tracking](#tracking)
@@ -95,7 +96,7 @@ Presently, the units and number of decimal places on these boxes are hardcoded. 
 
 ## Pulse Configuration
 
-At the bottom of the control tab, the program shows the current configuration of the pulse generator, along with a plot summarizing the current configuration. At present, the pulse generator configuration assumes that all pulse timings are relative to a single clock pulse, and that the pulse rate can be controlled by the user. More complicated configurations may be possible, but are not integrated with the software.
+At the bottom of the control tab, the program shows the current configuration of the pulse generator, along with a plot summarizing the current configuration. Like most other plots in the program, it can be zoomed with the mouse wheel and panned with the middle mouse button. At present, the pulse generator configuration assumes that all pulse timings are relative to a single clock pulse, and that the pulse rate can be controlled by the user. More complicated configurations may be possible, but are not integrated with the software.
 
 [![Pulse configuration](images/pulses.png)](images/pulses.png)
 
@@ -104,6 +105,29 @@ On the left side of the widget, the delay and pulse width for each channel can b
 [![Pulse configuration options](images/pulses-options.png)](images/pulses-options.png)
 
 The pulse channel name will be displayed on the UI. It is best to keep the name 4 characters or fewer. The "Active High/Active Low" button toggles the polarity of the pulse, and the step size boxes control how large of a step is taken when the user clicks one of the arrows or moves the mouse wheel in the corresponding control box for that channel.
+
+## LIF Control
+
+The LIF control panel allows configuration of parameters related to Laser-Induced fluorescence experiments (only if the program is built with LIF support; see [Installation and Configuration](Installation-and-Configuration)). The plot shows the current rolling average of the last several oscilloscope traces, and the controls on the right allow for configuring some of the oscilloscope settings:
+
+[![LIF Control Widget](images/lif-control.png)](images/lif-control.png)
+
+Control options:
+* **LIF V Scale**: Sets the vertical scale divisions for the LIF channel on the scope. This should be the channel that records the signal from the LIF detector (e.g., a PMT). Currently, the physical channel to which this corresponds must be hardcoded in the LifScope implementation, but this can be made more flexible in the future if needed.
+* **Sample Rate**: Sets the horizontal sampling rate of the scope.
+* **Record Length**: Sets the number of samples recorded per trigger event.
+* **Ref Enabled**: If enabled, a second channel will be recorded. The integrated LIF signal will be divided by the integrated signal from this channel. This is intended for normalizing the LIF signal by the relative pulse intensity of the excitation laser.
+
+More control options are accessible by right-clicking the LIF plot, which can be zoomed by using the mouse wheel and panned by middle-clicking and dragging:
+
+[![LIF Control Plot Context Menu](images/lif-control-context.png)](images/lif-control-context.png)
+
+* **Autoscale**: Reset plot to full scale.
+* **Wheel zoom factor**: Control how strongly each plot axis zooms when scrolling mouse wheel.
+* **Change LIF Gate**: Control the portion of the scope trace that is integrated to make the LIF signal. After choosing this option, use the mouse wheel to adjust the width of the gate (hold Ctrl to make the width change more quickly), and control the center position by moving the mouse. When finished, simply left-click the plot.
+* **Change Ref Gate**: Similar to "Change LIF Gate," but for the reference channel.
+* **Reset Averages**: Clear all averaged traces and restart averaging.
+* **Average X shots**: Change number of shots included in the rolling average.
 
 # CP-FTMW
 
