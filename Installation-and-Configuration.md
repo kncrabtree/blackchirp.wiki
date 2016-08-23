@@ -12,8 +12,9 @@
 
 * C++11 compliant compiler (e.g., gcc 4.8+)
 * Qt 5.3 or newer core, gui, network, and serialport modules and development files.
-* Qwt 6.1 or newer (http://qwt.sourceforge.net/) compiled against Qt 5. Note that the Qwt binaries distributed with some Linux distributions, including openSUSE Leap 42.1, are compiled against Qt 4. Use of these binaries will cause the program to crash immediately on launch. The Qwt header files should be accessible under `<qwt6/****.h>`. A symlink named qwt6 in /usr/include that points to the directory containing the Qwt header files is sufficient.
+* Qwt 6.1 or newer (http://qwt.sourceforge.net/) compiled against Qt 5. Note that the Qwt binaries distributed with some Linux distributions, including openSUSE Leap 42.1, are compiled against Qt 4. Use of these binaries will cause the program to crash immediately on launch. The Qwt header files should be accessible under `<qwt6/****.h>`. A symlink named qwt6 in /usr/local/include that points to the directory containing the Qwt header files is sufficient.
 * GNU Scientific Library 1.16 or newer together with a supported BLAS library. See the GSL documentation for a discussion of BLAS library options.
+* Eigen3 Linear Algebra Template Library (http://eigen.tuxfamily.org/). This is a header-only library.
 
 [top](https://github.com/kncrabtree/blackchirp/wiki/Installation-and-Configuration#contents)
 
