@@ -51,9 +51,6 @@ For instance, a FlowController object may turn off all of its flow channels to p
 * **Communication**: Configure and test communication for TCP, RS232, and GPIB instrments.
 If a communication problem occurs, it is often sufficient to simply open this menu and test the connection to the offending device to reset it and re-enable the program.
 * **Test all connections**: Tests communication to all devices associated with the program.
-* **IO Board**: A dialog that allows configuration settings to be made if an analog/digital I/O board is used with the program for recording auxiliary data.
-* **Rf Configuration**: Configure settings related to the microwave upconversion and downconversion chains.
-For more information, see the section on [Rf Configuration](Installation-and-Configuration#rf-configuration) in the Installation and Configuration page.
 
 ## View menu
 
@@ -70,15 +67,22 @@ From this dialog, you can also resolve snapshots and perform an ASCII export.
 [![Left Sidebar](images/bc-left-panel.png)](images/bc-left-panel.png)
 
 * **Expt**: Shows the number of either the _ongoing_ or  _last completed_ experiment, depending on whether an acquisition is active.
-* **TX**: The current oscillator frequency for the upconversion chain (controlled in the [Rf Configuration menu](Installation-and-Configuration#rf-configuration)).
-* **RCVR**: The current oscillator frequency for the downconversion chain (also controlled in the [Rf Configuration menu](Installation-and-Configuration#rf-configuration)).
-* **Flow Status box**: Shows the most recently measured manifold pressure and gas flow rates, if connected to an actual flow control unit.
+* **Chamber Status**: Shows current pressure in the chamber, if equipped with an appropriate sensor. If the chamber is equipped with a pressure controller, the LED indicates whether control mode is engaged.
+* **Clocks**: Shows last updated frequencies of various oscillators under the control of BlackChirp.
+    * **UpLO**: Frequency used for upconversion of chirp.
+    * **DownLO**: Frequency used for downconversion of FID.
+    * **AwgRef**: Frequency used as a reference for AWG sample clock.
+    * **DrClock**: Frequency used for double resonance experiment.
+    * **DigRef**: Frequency used as a reference for Digitizer sample clock.
+    * **ComRef**: Frequency of a common reference source (e.g., Rb Clock).
+* **Flow Status**: Shows the most recently measured manifold pressure and gas flow rates, if connected to an actual flow control unit.
 If a virtual control unit is used, this displays the values entered on the [control tab](#control).
 The LED next to the pressure indicates whether pressure PID control is enabled, and the LED next to each channel indicates whether gas flow is enabled on that channel.
-* **Pulse Configuration box**: Indicates which pulse generator channels are currently active.
+* **Pulse Configuration**: Indicates which pulse generator channels are currently active.
 * **FTMW Progress**: During an ongoing acquisition that involves CP-FTMW spectroscopy, this bar shows an indication of the CP-FTMW experiment progress.
 During a "Forever" experiment, this will show a busy progress bar, and during a "Peak Up" session, this will show progress toward filling the number of shots requested in the rolling average.
 * **LIF Progress**: During an ongoing acquisition that involves LIF, this bar shows an indication of the LIF experiment progress.
+* **Motor Status**: Shows positions of three motor axes, status of the limit switches, and progress for a motor scan.
 
 # Control
 
@@ -94,9 +98,13 @@ If using a gas flow controller equipped with a pressure gauge for PID control, t
 
 Presently, the units and number of decimal places on these boxes are hardcoded. In the event that more flexibility is needed, upvote [issue 4](https://github.com/kncrabtree/blackchirp/issues/4).
 
+## Chamber Pressure Control
+
+If your chamber is equipped with a throttling valve or other PID-enabled device for regulating pressure, the setpoint, control mode, and valve status can be controlled here. If the chamber is only equipped with a sensor (or -1 is chosen for PC in config.pri), this box will not be visible.
+
 ## Pulse Configuration
 
-At the bottom of the control tab, the program shows the current configuration of the pulse generator, along with a plot summarizing the current configuration. Like most other plots in the program, it can be zoomed with the mouse wheel and panned with the middle mouse button. At present, the pulse generator configuration assumes that all pulse timings are relative to a single clock pulse, and that the pulse rate can be controlled by the user. More complicated configurations may be possible, but are not integrated with the software.
+At the bottom of the control tab, the program shows the current configuration of the pulse generator, along with a plot summarizing the current configuration. Like most other plots in the program, it can be zoomed with the mouse wheel and panned with the middle mouse button. At present, the pulse generator configuration assumes that all pulse timings are relative to a single clock pulse, and that the pulse rate can be controlled by the user. More complicated configurations may be possible, but are not (yet!) integrated with the software. If these are needed, please file an issue with details.
 
 [![Pulse configuration](images/pulses.png)](images/pulses.png)
 
