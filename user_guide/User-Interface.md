@@ -112,11 +112,11 @@ On the left side of the widget, the delay and pulse width for each channel can b
 
 [![Pulse configuration options](images/pulses-options.png)](images/pulses-options.png)
 
-The pulse channel name will be displayed on the UI. It is best to keep the name 4 characters or fewer. The "Active High/Active Low" button toggles the polarity of the pulse, and the step size boxes control how large of a step is taken when the user clicks one of the arrows or moves the mouse wheel in the corresponding control box for that channel.
+The pulse channel name will be displayed on the UI. It is best to keep the name 4 characters or fewer. The "Active High/Active Low" button toggles the polarity of the pulse, and the step size boxes control how large of a step is taken when the user clicks one of the arrows or moves the mouse wheel in the corresponding control box for that channel. The "Role" box contains several known functions for pulses. For instance, the AWG role indicates that this pulse triggers the AWG, and BlackChirp will ensure that this channel is active for CP-FTMW experiments. The "Amp" and "Prot" roles, if designated, are used for gating a high-power amplifier and protection switch, respectively. If these pulse roles are active, BlackChirp will ensure that the timings of those channels are coordinated with the chirp duration and AWG trigger delay.
 
 ## LIF Control
 
-The LIF control panel allows configuration of parameters related to Laser-Induced fluorescence experiments (only if the program is built with LIF support; see [Installation and Configuration](Installation-and-Configuration)). The plot shows the current rolling average of the last several oscilloscope traces, and the controls on the right allow for configuring some of the oscilloscope settings:
+The LIF control panel allows configuration of parameters related to Laser-Induced Fluorescence experiments (only if the program is built with LIF support; see [Installation and Configuration](Installation-and-Configuration)). The plot shows the current rolling average of the last several oscilloscope traces, and the controls on the right allow for configuring some of the oscilloscope settings:
 
 [![LIF Control Widget](images/lif-control.png)](images/lif-control.png)
 
