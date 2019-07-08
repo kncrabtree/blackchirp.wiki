@@ -3,7 +3,7 @@
 * [Overview](#overview)
 * [File Types](#file-types)
     * [Chirp file (.chp)](#chirp-file-chp)
-    * [FID file (.fid)](#fid-file-fid)
+    * [FID file (.fid and .mfd)](#fid-file-fid)
     * [Header file (.hdr)](#header-file-hdr)
     * [LIF file (.lif)](#lif-file-lif)
     * [Log file (.log)](#log-file-log)
@@ -58,9 +58,9 @@ This file can be loaded in the chirp configuration stage of the Experiment Creat
 
 [top](#contents)
 
-## FID file (.fid)
+## FID file (.fid and .mfd)
 
-The FID file contains information about all Free Induction Decays recorded during a CP-FTMW measurement in a custom binary format. This file cannot be meaningfully viewed with a text editor, but the [python analysis scripts](Python-Analysis-Scripts) are capable of reading these files, as is BlackChirp itself.
+The FID file contains information about all Free Induction Decays recorded during a CP-FTMW measurement in a custom binary format. This file cannot be meaningfully viewed with a text editor, but the [python analysis scripts](Python-Analysis-Scripts) are capable of reading these files, as is BlackChirp itself. The .fid extension is used when the file contains only a single averaged oscilloscope record (which may contain multiple time frames), and the .mfd (multiple FID) extension is used when there are multiple averaged oscilloscope records, such as in a segmented CP-FTMW scan that steps through multiple LO frequencies.
 
 TODO: Add link to developer guide with more details about file format
 
@@ -138,7 +138,7 @@ Wed Sep 2 17:20:31 2015: Final number of shots: 768
 
 [top](#contents)
 
-## Snapshot file (.snp; -snap.fid~)
+## Snapshot file (.snp; -snap.fid~ etc)
 
 Autosave snapshots are encoded in two files: a plaintext .snp file that contains information about how many and what types of snapshots have been recorded, and a -snapX.fid~ file that contains the actual snapshot data in binary format. These files should never be modified; they are used internally by BlackChirp to enable its snapshot functionality. After the snapshots are "resolved" in the BlackChirp program, these files will be removed.
 
